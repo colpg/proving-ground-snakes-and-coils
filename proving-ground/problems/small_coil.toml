@@ -1,0 +1,14 @@
+id = "small_coil"
+kind = "prove"
+theorem = "Snake.small_coil"
+statement = "Snake.small_coil.Statement"
+level = "warm-up"
+places = 1
+uses = ["bridge_coil"]
+fidelity = "unreviewed"
+note = "A known result: the longest coil in the ordinary cube has six edges. It is here so that the whole path can be tried on something small: write the coil as the list of its vertices, show that the list passes `Snake.okCoil` (one `decide` does it), and apply `bridge_coil`. An answer may import the proof of `bridge_coil`, and may also prove the statement by any other route."
+
+[source]
+id = "The longest coil in the 3-cube; in the registry Leaps in Bounds as coil-in-the-box-3, lower bound 6"
+address = "https://leapsinbounds.org/constants/coil-in-the-box-3/"
+in_words = "Some coil in the 3-dimensional cube has length at least 6. The cycle through the vertices 0, 1, 3, 7, 6, 4 is one."

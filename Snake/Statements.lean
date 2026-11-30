@@ -1,0 +1,68 @@
+import LeapsInBounds.Statements.SnakeInTheBox
+import Snake.Defs
+
+/-!
+# One named statement per problem
+
+Written by the maintainer's generator. Every statement uses `LowerBound` or `CoilLowerBound` of the registry Leaps in
+Bounds, whose file is copied unchanged into `LeapsInBounds/Statements/`. The two bridges also use this goal's own
+check, `Snake.okSnake` and `Snake.okCoil`.
+-/
+
+/-- A list of numbers that passes this goal's check for snakes in the n-cube is a snake in the registry's sense, of length one less than its number of entries, so the longest snake in the n-cube is at least that long. -/
+abbrev Snake.bridge_snake.Statement : Prop :=
+  ∀ (n : Nat) (vs : List Nat), Snake.okSnake n vs = true →
+    ∀ L, L + 1 ≤ vs.length → LeapsInBounds.SnakeInTheBox.LowerBound n L
+
+/-- A list of numbers that passes this goal's check for coils in the n-cube is a coil in the registry's sense, of length its number of entries, so the longest coil in the n-cube is at least that long. -/
+abbrev Snake.bridge_coil.Statement : Prop :=
+  ∀ (n : Nat) (vs : List Nat), Snake.okCoil n vs = true →
+    ∀ L, L ≤ vs.length → LeapsInBounds.SnakeInTheBox.CoilLowerBound n L
+
+/-- Some snake in the 3-dimensional cube has length at least 4. The path through the vertices 0, 1, 3, 7, 6 is one. -/
+abbrev Snake.small_snake.Statement : Prop :=
+  LeapsInBounds.SnakeInTheBox.LowerBound 3 4
+
+/-- Some coil in the 3-dimensional cube has length at least 6. The cycle through the vertices 0, 1, 3, 7, 6, 4 is one. -/
+abbrev Snake.small_coil.Statement : Prop :=
+  LeapsInBounds.SnakeInTheBox.CoilLowerBound 3 6
+
+/-- Some snake in the 9-dimensional cube has length at least 192. The longest one known has length 191. -/
+abbrev Snake.snake_9_gt_191.Statement : Prop :=
+  LeapsInBounds.SnakeInTheBox.LowerBound 9 192
+
+/-- Some snake in the 10-dimensional cube has length at least 380. The longest one known has length 379. -/
+abbrev Snake.snake_10_gt_379.Statement : Prop :=
+  LeapsInBounds.SnakeInTheBox.LowerBound 10 380
+
+/-- Some snake in the 11-dimensional cube has length at least 751. The longest one known has length 750. -/
+abbrev Snake.snake_11_gt_750.Statement : Prop :=
+  LeapsInBounds.SnakeInTheBox.LowerBound 11 751
+
+/-- Some snake in the 12-dimensional cube has length at least 1481. The longest one known has length 1480. -/
+abbrev Snake.snake_12_gt_1480.Statement : Prop :=
+  LeapsInBounds.SnakeInTheBox.LowerBound 12 1481
+
+/-- Some snake in the 13-dimensional cube has length at least 2947. The longest one known has length 2946. -/
+abbrev Snake.snake_13_gt_2946.Statement : Prop :=
+  LeapsInBounds.SnakeInTheBox.LowerBound 13 2947
+
+/-- Some coil in the 9-dimensional cube has length at least 193. The longest one known has length 192. -/
+abbrev Snake.coil_9_gt_192.Statement : Prop :=
+  LeapsInBounds.SnakeInTheBox.CoilLowerBound 9 193
+
+/-- Some coil in the 10-dimensional cube has length at least 375. The longest one known has length 374. -/
+abbrev Snake.coil_10_gt_374.Statement : Prop :=
+  LeapsInBounds.SnakeInTheBox.CoilLowerBound 10 375
+
+/-- Some coil in the 11-dimensional cube has length at least 741. The longest one known has length 740. -/
+abbrev Snake.coil_11_gt_740.Statement : Prop :=
+  LeapsInBounds.SnakeInTheBox.CoilLowerBound 11 741
+
+/-- Some coil in the 12-dimensional cube has length at least 1469. The longest one known has length 1468. -/
+abbrev Snake.coil_12_gt_1468.Statement : Prop :=
+  LeapsInBounds.SnakeInTheBox.CoilLowerBound 12 1469
+
+/-- Some coil in the 13-dimensional cube has length at least 2933. The longest one known has length 2932. -/
+abbrev Snake.coil_13_gt_2932.Statement : Prop :=
+  LeapsInBounds.SnakeInTheBox.CoilLowerBound 13 2933

@@ -1,0 +1,14 @@
+id = "small_snake"
+kind = "prove"
+theorem = "Snake.small_snake"
+statement = "Snake.small_snake.Statement"
+level = "warm-up"
+places = 1
+uses = ["bridge_snake"]
+fidelity = "unreviewed"
+note = "A known result: the longest snake in the ordinary cube has four edges. It is here so that the whole path can be tried on something small before a search is spent on a record: write the snake as the list of its vertices, show that the list passes `Snake.okSnake` (one `decide` does it), and apply `bridge_snake`. The README has this answer written out. An answer may import the proof of `bridge_snake`, and may also prove the statement by any other route."
+
+[source]
+id = "The longest snake in the 3-cube; in the registry Leaps in Bounds as snake-in-the-box-3, lower bound 4"
+address = "https://leapsinbounds.org/constants/snake-in-the-box-3/"
+in_words = "Some snake in the 3-dimensional cube has length at least 4. The path through the vertices 0, 1, 3, 7, 6 is one."

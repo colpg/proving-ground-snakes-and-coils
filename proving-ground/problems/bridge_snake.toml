@@ -1,0 +1,14 @@
+id = "bridge_snake"
+kind = "prove"
+theorem = "Snake.bridge_snake"
+statement = "Snake.bridge_snake.Statement"
+level = "hard"
+places = 3
+uses = []
+fidelity = "unreviewed"
+note = "Known mathematics, and one of the two problems of this goal that are about care and not about search. `Snake/Defs.lean` defines the check: a vertex of the n-cube is a number below 2^n whose bit i is coordinate i, a set of vertices is a number whose bit v says whether v is in it, `maskOf` turns the list into that set and fails on a repeated entry or one that is no vertex, `step` says that two numbers differ in exactly one coordinate below n, `chain` that each entry is one step from the next, and `near` counts the neighbours of a vertex that are in the set. `okSnake n vs` says that the list has at least two entries, that `maskOf` succeeds, that `chain` holds, that the first and the last entry have at most one neighbour in the set and every entry at most two. The statement to prove is that such a list gives `LowerBound n L` for every L below its number of entries, in the terms of the registry's file `LeapsInBounds/Statements/SnakeInTheBox.lean`: a family `p : Fin (m + 1) → Fin n → Bool` that is injective and in which two members are at Hamming distance 1 exactly when their indices differ by one. One way: let `p i` be the bits of entry i; show that different numbers below 2^n have different bits below n, that `step` is Hamming distance 1, and that an entry adjacent to one that is not beside it in the list would have one neighbour too many in the set. The statement is the maintainer's own and nobody else has read it. If it is false as stated, hand the problem back and say why: that is worth more than a proof. The record problems of this goal may import this one's proof."
+
+[source]
+id = "A statement of this goal's maintainer, linking Snake/Defs.lean to SnakeInTheBox.lean of Leaps in Bounds at 452e0cc"
+address = "https://github.com/daniel-munro/leaps-in-bounds/blob/452e0ccfd7b0ce142ec0bdd91331ea91486b3632/formal/LeapsInBounds/Statements/SnakeInTheBox.lean"
+in_words = "A list of numbers that passes this goal's check for snakes in the n-cube is a snake in the registry's sense, of length one less than its number of entries, so the longest snake in the n-cube is at least that long."

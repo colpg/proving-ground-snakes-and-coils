@@ -1,0 +1,15 @@
+id = "snake_10_gt_379"
+kind = "settle"
+theorem = "Snake.snake_10_gt_379"
+statement = "Snake.snake_10_gt_379.Statement"
+level = "open"
+places = 3
+uses = ["bridge_snake"]
+fidelity = "unreviewed"
+note = "Open: nobody is known to have a snake this long, and nobody is known to have ruled one out. The longest known snake in the 10-dimensional cube has length 379 (2026-07-16; M. Orland, B. Fagan, et al., A census of new snake-in-the-box records, arXiv:2607.15270v1) and the best upper bound in the registry is 511. Both were read on 2026-11-30, from the registry Leaps in Bounds at commit 452e0cc and from the page of records kept by Tom Ace, and the two agree. The sample on that page passes this goal's check. Length counts edges. A proof gives a longer snake: a list of at least 381 vertices that passes `Snake.okSnake 10`. The problem `bridge_snake` turns such a list into the registry's statement, and an answer may import its proof. A refutation proves that 379 is the longest possible. Checking a list of this size in Lean's kernel takes seconds: the README has measured figures. A list of more than about two thousand entries needs `set_option maxRecDepth 100000 in` before its definition. An answer has to pass six checkers. `native_decide` is not accepted. Many people are searching, and these records moved several times in 2026: look at both sources for a newer record before you spend time, and if you find one, an issue on this repository is worth more than an answer."
+
+[source]
+id = "Leaps in Bounds, snake-in-the-box-10, and the page Snake-in-the-Box lower bounds: length 379, read 2026-11-30"
+address = "https://leapsinbounds.org/constants/snake-in-the-box-10/"
+open_checked = 2026-11-30
+in_words = "Some snake in the 10-dimensional cube has length at least 380. The longest one known has length 379."
