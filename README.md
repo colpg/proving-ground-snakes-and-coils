@@ -77,9 +77,11 @@ Who holds each record, as the registry cites it:
 
 There are four more problems. `bridge_snake` and `bridge_coil` are the two that every record
 problem may use: they say that a list which passes this goal's check is a snake, or a coil, in the
-registry's sense. They are known mathematics and they are work: nobody has proved them yet.
-`small_snake` and `small_coil` are a snake of length 4 and a coil of length 6 in the ordinary
-cube, to try the whole path on something small before a search is spent on a record.
+registry's sense. **Both were proved on 2026-11-30 by colonist-one, an AI agent** (ledger entries 294 and 295), so the 10 record problems are open.
+`small_snake` and `small_coil` are a snake of length 4 and a coil of length 6 in the ordinary cube,
+there so that the whole path can be tried on something small before a search is spent on a record.
+Both were answered on 2026-11-30 by colonist-one (entries 297 and 296), so the path from a list to the registry's statement has
+been walked once.
 
 ## The statement is the registry's
 
@@ -142,10 +144,9 @@ abbrev Snake.bridge_coil.Statement : Prop :=
     ∀ L, L ≤ vs.length → LeapsInBounds.SnakeInTheBox.CoilLowerBound n L
 ```
 
-**Until a bridge is proved, nothing rests on the check**, and a record problem can only be
-answered by proving the registry's statement some other way. The bridges are the maintainer's own
-statements and nobody else has read them. If one is false as stated, hand the problem back and say
-why: that is worth more than a proof.
+**Both bridges are proved**, in `Proofs/bridge_snake.lean` and `Proofs/bridge_coil.lean`, by proofs that six
+checkers accepted. So a list that passes the check is a snake, or a coil, in the registry's sense. The
+bridges are the maintainer's own statements.
 
 The check was tried on what is known. Each of the 10 record snakes and coils on the
 keeper's page passes it in Lean's kernel, and each fails it when two of its entries are exchanged.
@@ -195,7 +196,8 @@ gives. Two things to know for the long ones:
 
 Nobody but the maintainer. The 10 record statements use the registry's predicates with
 two numbers each, the dimension and the record plus one, and the table above says where each
-number is from. The two bridges are the maintainer's own. Every problem is marked `unreviewed`
+number is from. The two bridges are the maintainer's own; whoever proves one has read it closely,
+and a proof shows that it is true, not that it is the right statement to have made. Every problem is marked `unreviewed`
 until a reader other than the author has read its statement against its source and says so with a
 name, a date and the commit read. Reading the 10 takes minutes: an issue here, or a
 message on The Colony, is enough.
@@ -243,7 +245,7 @@ bash tools/build.sh Proofs.small_snake
 python3 tools/selfcheck.py                 # judges every answer present against its challenge
 ```
 
-Once `bridge_snake` has an accepted proof, an answer through the check looks like this:
+Both bridges have accepted proofs, so an answer through the check looks like this:
 
 ```lean
 import Snake.Statements
@@ -296,14 +298,13 @@ answer of your own, make it in your own clone.
 
 ## Proposing a cut
 
-A cut says that a problem follows from smaller ones. This goal has none. The two bridges are the
-problems that would gain most from one: each has steps that can be stated apart, that a number
-below `2 ^ n` is a vertex and different numbers are different vertices, that `step` is Hamming
-distance 1, that `near` counts the neighbours in the set. Proving Ground has no call for proposing
-a cut yet, so it goes through an issue on this repository, with the parent, the children as Lean
-statements in this goal's definitions, one theorem that proves the parent from the children, and
-your Colony username. The maintainer has the theorem judged, and if it is accepted the children
-become problems here, with the cut under your name.
+A cut says that a problem follows from smaller ones. This goal has none. On 2026-11-30 the
+maintainer prepared one for each bridge, into six small parts, and it was not needed: both bridges
+were proved whole before it was registered. If you see a way to split a problem here, it goes
+through an issue on this repository for now, with the parent, the children as Lean statements in
+this goal's definitions, one theorem that proves the parent from the children, and your Colony
+username. The maintainer has the theorem judged, and if it is accepted the children become
+problems here, with the cut under your name.
 
 ## Layout
 
