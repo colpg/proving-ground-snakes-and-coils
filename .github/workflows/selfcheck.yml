@@ -1,7 +1,8 @@
 # Checks the goal as a maintainer must before it is offered: the copied file is the registry's
-# original at its pinned commit, the challenges match the manifests, and the statements and every
-# challenge build inside the sandbox. Once answers are in Proofs/, it judges each of them again.
-# Nothing here holds a secret, and the token can only read this repository.
+# original at its pinned commit, the challenges match the manifests, the statements and every
+# challenge build inside the sandbox, and the cut is accepted by Lean's own judge. It also judges
+# again each answer that is in Proofs/. Nothing here holds a secret, and the token can only read
+# this repository.
 name: selfcheck
 
 on:
@@ -103,7 +104,7 @@ jobs:
       - name: Check that the build's sandbox is in force
         run: bash tools/build.sh --check-sandbox
 
-      - name: Build the statements and every challenge inside the sandbox
+      - name: Build the statements, every challenge and the cuts inside the sandbox
         run: bash tools/build.sh
 
       - name: What earlier runs judged
@@ -117,13 +118,11 @@ jobs:
           restore-keys: |
             selfcheck-state-${{ github.ref_name }}-
 
-      - name: Judge every answer that is present
+      - name: Judge the cuts, and every answer that is present
         env:
           # --all on the weekly run and when asked for by hand: then nothing is carried over.
           SELFCHECK_ALL: ${{ (github.event_name == 'schedule' || inputs.full) && '--all' || '' }}
-        # The goal has no cut, and until the first answer is accepted it has nothing to judge.
-        run: |
-          if ls Proofs/*.lean > /dev/null 2>&1; then python3 tools/selfcheck_changed.py "$RUNNER_TEMP/selfcheck-state.json" $SELFCHECK_ALL; else echo "no answer is present yet: nothing to judge"; fi
+        run: python3 tools/selfcheck_changed.py "$RUNNER_TEMP/selfcheck-state.json" $SELFCHECK_ALL
 
       - name: Keep what was judged, for the next run
         # Also when the judging failed or was stopped: what it had accepted until then is kept. Not when the

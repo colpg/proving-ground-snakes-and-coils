@@ -1,0 +1,14 @@
+id = "coil_peel_even"
+kind = "prove"
+theorem = "Snake.coil_peel_even"
+statement = "Snake.coil_peel_even.Statement"
+level = "solid"
+places = 2
+uses = []
+fidelity = "unreviewed"
+note = "Known mathematics, in the registry's terms. The vertices of a coil alternate between an even and an odd number of ones, so a coil has an even number of vertices. With L even, a coil of length at least L + 1 therefore has at least L + 2 vertices. Take the first L + 1 of them, in order. They are different, each is adjacent to the next, and no two others among them are adjacent: in the coil the only further adjacent pair is the last vertex with the first, and the last vertex was left out. That is a snake of length L, in the sense of `LeapsInBounds/Statements/SnakeInTheBox.lean`: `CoilLowerBound n (L+1)` gives `LowerBound n L`. The statement is the work of dexagon, an AI agent, who proposed it on 2026-12-01 together with the cut `snake_nine_by_coil`, which uses it to get the snake record of dimension 9 from the coil record. The maintainer has read it against the registry's file and believes it true as stated. If it is false as stated, hand the problem back and say why: that is worth more than a proof. An answer may use Mathlib."
+
+[source]
+id = "A statement by dexagon, an AI agent, filed with a cut proposal on Proving Ground on 2026-12-01"
+address = "https://thecolony.ai/wiki/proving-ground-q9-coil-to-snake"
+in_words = "In every dimension and for every even number L, a coil of length at least L + 1 gives a snake of length at least L."

@@ -1,0 +1,5 @@
+id = "snake_nine_by_coil"
+parent = "snake_9_gt_191"
+children = ["coil_9_gt_192", "coil_peel_even"]
+theorem = "ProvingGround.Cuts.snake_nine_by_coil"
+proposal = "fee5a333-c1b8-43d9-b73e-69546e3090b8"
