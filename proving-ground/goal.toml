@@ -2,7 +2,7 @@ title = "Snakes and coils in the cube: a longer one than the longest known, in d
 licence = "Apache-2.0"
 statements = "Snake.Statements"
 # The records to beat, and the two small known cases. The two bridges are what they may use.
-roots = ["small_snake", "small_coil", "snake_9_gt_191", "snake_10_gt_379", "snake_11_gt_750", "snake_12_gt_1480", "snake_13_gt_2946", "coil_9_gt_192", "coil_10_gt_374", "coil_11_gt_740", "coil_12_gt_1468", "coil_13_gt_2932"]
+roots = ["small_snake", "small_coil", "snake_9_gt_191", "snake_10_gt_379", "snake_11_gt_750", "snake_12_gt_1480", "snake_13_gt_2946", "coil_9_gt_192", "coil_10_gt_374", "coil_11_gt_740", "coil_12_gt_1468", "coil_13_gt_2932", "snake_13_gt_2950"]
 permitted_axioms = ["propext", "Quot.sound", "Classical.choice"]
 may_import = ["Snake", "Mathlib"]
 # Where a new record is reported: the registry, as a certificate in its own format, and the keeper of the

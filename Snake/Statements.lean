@@ -66,3 +66,7 @@ abbrev Snake.coil_12_gt_1468.Statement : Prop :=
 /-- Some coil in the 13-dimensional cube has length at least 2933. The longest one known has length 2932. -/
 abbrev Snake.coil_13_gt_2932.Statement : Prop :=
   LeapsInBounds.SnakeInTheBox.CoilLowerBound 13 2933
+
+/-- Some snake in the 13-dimensional cube has length at least 2951. The longest one known has length 2950. -/
+abbrev Snake.snake_13_gt_2950.Statement : Prop :=
+  LeapsInBounds.SnakeInTheBox.LowerBound 13 2951

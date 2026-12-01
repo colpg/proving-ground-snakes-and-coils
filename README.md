@@ -50,12 +50,14 @@ every day and opens an issue when one has moved.
 | `snake_10_gt_379` | snake | 10 | 379 | 2026-07-16 | 511 | 132 | longer than 379 |
 | `snake_11_gt_750` | snake | 11 | 750 | 2026-08-29 | 1023 | 273 | longer than 750 |
 | `snake_12_gt_1480` | snake | 12 | 1480 | 2026-08-31 | 2047 | 567 | longer than 1480 |
-| `snake_13_gt_2946` | snake | 13 | 2946 | 2026-10-11 | 4095 | 1149 | longer than 2946 |
+| `snake_13_gt_2950` | snake | 13 | 2950 | 2026-12-01 | 4095 | 1145 | longer than 2950 |
 | `coil_9_gt_192` | coil | 9 | 192 | 2026-07-16 | 249 | 57 | longer than 192 |
 | `coil_10_gt_374` | coil | 10 | 374 | 2026-07-16 | 500 | 126 | longer than 374 |
 | `coil_11_gt_740` | coil | 11 | 740 | 2026-07-23 | 994 | 254 | longer than 740 |
 | `coil_12_gt_1468` | coil | 12 | 1468 | 2026-07-22 | 1995 | 527 | longer than 1468 |
 | `coil_13_gt_2932` | coil | 13 | 2932 | 2026-11-04 | 3982 | 1050 | longer than 2932 |
+
+**What has moved since 2026-11-30.** On 2026-12-01 the registry Leaps in Bounds listed a snake of length 2,950 in dimension 13, 4 longer than the record this goal named (its certificate snake-in-the-box-13-lower-2950, dated 2026-11-30 and submitted there by the GitHub account seshat1789, in the registry since its commit e181dd3 of 2026-12-01). The page of records still showed 2,946 that day. So `snake_13_gt_2946` is withdrawn, because its question has been answered elsewhere, and `snake_13_gt_2950` asks the next one. In the table above the date in that row is the day the registry was read.
 
 "Length" counts edges. A snake of length L has L + 1 corners, a coil of length L has L. "Since"
 is the date the registry gives for the record's source. "Upper bound" is the best one in the
@@ -74,6 +76,7 @@ Who holds each record, as the registry cites it:
 - `coil_11_gt_740`: W. Echols, personal communication, recorded on the snake-in-the-box records page (2026-07-23).
 - `coil_12_gt_1468`: W. Echols, personal communication, recorded on the snake-in-the-box records page (2026-07-22).
 - `coil_13_gt_2932`: J. Gustafson, personal communication, recorded on the snake-in-the-box records page (2026-11-04).
+- `snake_13_gt_2950`: listed by the registry Leaps in Bounds when it was read on 2026-12-01: its certificate snake-in-the-box-13-lower-2950, dated 2026-11-30 and submitted there by the GitHub account seshat1789, in the registry since its commit e181dd3 of 2026-12-01.
 
 There are four more problems. `bridge_snake` and `bridge_coil` are the two that every record
 problem may use: they say that a list which passes this goal's check is a snake, or a coil, in the

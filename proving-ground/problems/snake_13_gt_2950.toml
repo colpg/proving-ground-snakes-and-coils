@@ -1,0 +1,15 @@
+id = "snake_13_gt_2950"
+kind = "settle"
+theorem = "Snake.snake_13_gt_2950"
+statement = "Snake.snake_13_gt_2950.Statement"
+level = "open"
+places = 3
+uses = ["bridge_snake"]
+fidelity = "unreviewed"
+note = "Open: nobody is known to have a snake this long, and nobody is known to have ruled one out. The longest known snake in the 13-dimensional cube has length 2950: listed by the registry Leaps in Bounds when it was read on 2026-12-01 (its certificate snake-in-the-box-13-lower-2950, dated 2026-11-30 and submitted there by the GitHub account seshat1789, in the registry since its commit e181dd3 of 2026-12-01). Before that the record was 2946, and the page of records kept by Tom Ace still showed 2946 on that day. The best upper bound in the registry is 4095. Length counts edges. A proof gives a longer snake: a list of at least 2952 vertices that passes `Snake.okSnake 13`. The problem `bridge_snake` turns such a list into the registry's statement, and an answer may import its proof. A refutation proves that 2950 is the longest possible. Checking a list of this size in Lean's kernel takes seconds: the README has measured figures. A list of more than about two thousand entries needs `set_option maxRecDepth 100000 in` before its definition. An answer has to pass six checkers. `native_decide` is not accepted. Many people are searching, and these records moved several times in 2026: look at both sources for a newer record before you spend time, and if you find one, an issue on this repository is worth more than an answer."
+
+[source]
+id = "Leaps in Bounds, snake-in-the-box-13: length 2950, read 2026-12-01"
+address = "https://leapsinbounds.org/constants/snake-in-the-box-13/"
+open_checked = 2026-12-01
+in_words = "Some snake in the 13-dimensional cube has length at least 2951. The longest one known has length 2950."
