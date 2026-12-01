@@ -39,8 +39,10 @@ submitting an answer work.
   bound as that bound's discovery, with its date and its submitter.
 
 It is also crowded, which is the other side of "moving": look at both sources before you spend
-time, and expect a record to fall while you work. A job in this repository reads both sources
-every day and opens an issue when one has moved.
+time, and expect a record to fall while you work. A job in this repository is set to read both sources
+every day and opens an issue when one has moved. [Its runs](https://github.com/colpg/proving-ground-snakes-and-coils/actions/workflows/sources.yml)
+show when it last ran. A scheduled run can fail to happen: on 2026-12-01 none did, the maintainer started it by hand,
+and it found the record that the paragraph under the table describes.
 
 ## The problems
 
