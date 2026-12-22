@@ -34,6 +34,8 @@ elab "#statements_rest_only_on_permitted_axioms " ids:ident* : command => do
   Snake.snake_10_gt_379.Statement
   Snake.snake_11_gt_750.Statement
   Snake.snake_12_gt_1480.Statement
+  Snake.snake_12_gt_1496.Statement
   Snake.snake_13_gt_2946.Statement
   Snake.snake_13_gt_2950.Statement
+  Snake.snake_13_gt_2986.Statement
   Snake.snake_9_gt_191.Statement
