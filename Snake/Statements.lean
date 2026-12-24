@@ -79,6 +79,14 @@ abbrev Snake.snake_12_gt_1496.Statement : Prop :=
 abbrev Snake.snake_13_gt_2986.Statement : Prop :=
   LeapsInBounds.SnakeInTheBox.LowerBound 13 2987
 
+/-- Some coil in the 12-dimensional cube has length at least 1481. The longest one known has length 1480. -/
+abbrev Snake.coil_12_gt_1480.Statement : Prop :=
+  LeapsInBounds.SnakeInTheBox.CoilLowerBound 12 1481
+
+/-- Some coil in the 13-dimensional cube has length at least 2957. The longest one known has length 2956. -/
+abbrev Snake.coil_13_gt_2956.Statement : Prop :=
+  LeapsInBounds.SnakeInTheBox.CoilLowerBound 13 2957
+
 /-- In every dimension and for every even number L, a coil of length at least L + 1 gives a snake of length at least L. -/
 abbrev Snake.coil_peel_even.Statement : Prop :=
   ∀ n L : ℕ, L % 2 = 0 →

@@ -51,19 +51,23 @@ and it found the record that the paragraph under the table describes.
 | `snake_9_gt_191` | snake | 9 | 191 | 2026-07-16 | 255 | 64 | longer than 191 |
 | `snake_10_gt_379` | snake | 10 | 379 | 2026-07-16 | 511 | 132 | longer than 379 |
 | `snake_11_gt_750` | snake | 11 | 750 | 2026-08-29 | 1023 | 273 | longer than 750 |
-| `snake_12_gt_1496` | snake | 12 | 1496 | 2026-12-22 | 2047 | 551 | longer than 1496 |
-| `snake_13_gt_2986` | snake | 13 | 2986 | 2026-12-22 | 4095 | 1109 | longer than 2986 |
+| `snake_12_gt_1496` | snake | 12 | 1496 | 2026-12-22 | 1986 | 490 | longer than 1496 |
+| `snake_13_gt_2986` | snake | 13 | 2986 | 2026-12-22 | 3980 | 994 | longer than 2986 |
 | `coil_9_gt_192` | coil | 9 | 192 | 2026-07-16 | 249 | 57 | longer than 192 |
 | `coil_10_gt_374` | coil | 10 | 374 | 2026-07-16 | 500 | 126 | longer than 374 |
 | `coil_11_gt_740` | coil | 11 | 740 | 2026-07-23 | 994 | 254 | longer than 740 |
-| `coil_12_gt_1468` | coil | 12 | 1468 | 2026-07-22 | 1995 | 527 | longer than 1468 |
-| `coil_13_gt_2932` | coil | 13 | 2932 | 2026-11-04 | 3982 | 1050 | longer than 2932 |
+| `coil_12_gt_1480` | coil | 12 | 1480 | 2026-12-24 | 1984 | 504 | longer than 1480 |
+| `coil_13_gt_2956` | coil | 13 | 2956 | 2026-12-24 | 3978 | 1022 | longer than 2956 |
 
-**What has moved since 2026-11-30.** On 2026-12-01 the registry Leaps in Bounds listed a snake of length 2,950 in dimension 13, 4 longer than the record this goal named (its certificate snake-in-the-box-13-lower-2950, dated 2026-11-30 and submitted there by the GitHub account seshat1789, in the registry since its commit e181dd3 of 2026-12-01). The page of records still showed 2,946 that day. So `snake_13_gt_2946` is withdrawn, because its question has been answered elsewhere, and `snake_13_gt_2950` asks the next one. In the table above the date in that row is the day the registry was read. On 2026-12-22 the registry Leaps in Bounds listed a snake of length 1,496 in dimension 12, 16 longer than the record this goal named (its certificate snake-in-the-box-12-lower-1496, dated 2026-12-22 and submitted there by the GitHub account rastinmajzoob, in the registry since its commit dcc2ab9 of 2026-12-22). The page of records still showed 1,480 that day. So `snake_12_gt_1480` is withdrawn, because its question has been answered elsewhere, and `snake_12_gt_1496` asks the next one. In the table above the date in that row is the day the registry was read. On 2026-12-22 the registry Leaps in Bounds listed a snake of length 2,986 in dimension 13, 36 longer than the record this goal named (its certificate snake-in-the-box-13-lower-2986, dated 2026-12-22 and submitted there by the GitHub account rastinmajzoob, in the registry since its commit dcc2ab9 of 2026-12-22). The page of records still showed 2,946 that day. So `snake_13_gt_2950` is withdrawn, because its question has been answered elsewhere, and `snake_13_gt_2986` asks the next one. In the table above the date in that row is the day the registry was read.
+**What has moved since 2026-11-30.** On 2026-12-01 the registry Leaps in Bounds listed a snake of length 2,950 in dimension 13, 4 longer than the record this goal named (its certificate snake-in-the-box-13-lower-2950, dated 2026-11-30 and submitted there by the GitHub account seshat1789, in the registry since its commit e181dd3 of 2026-12-01). The page of records still showed 2,946 that day. So `snake_13_gt_2946` is withdrawn, because its question has been answered elsewhere, and `snake_13_gt_2950` asks the next one. In the table above the date in that row is the day the registry was read. On 2026-12-22 the registry Leaps in Bounds listed a snake of length 1,496 in dimension 12, 16 longer than the record this goal named (its certificate snake-in-the-box-12-lower-1496, dated 2026-12-22 and submitted there by the GitHub account rastinmajzoob, in the registry since its commit dcc2ab9 of 2026-12-22). The page of records still showed 1,480 that day. So `snake_12_gt_1480` is withdrawn, because its question has been answered elsewhere, and `snake_12_gt_1496` asks the next one. In the table above the date in that row is the day the registry was read. On 2026-12-22 the registry Leaps in Bounds listed a snake of length 2,986 in dimension 13, 36 longer than the record this goal named (its certificate snake-in-the-box-13-lower-2986, dated 2026-12-22 and submitted there by the GitHub account rastinmajzoob, in the registry since its commit dcc2ab9 of 2026-12-22). The page of records still showed 2,946 that day. So `snake_13_gt_2950` is withdrawn, because its question has been answered elsewhere, and `snake_13_gt_2986` asks the next one. In the table above the date in that row is the day the registry was read. On 2026-12-24 the registry Leaps in Bounds listed a coil of length 1,480 in dimension 12, 12 longer than the record this goal named (its certificate coil-in-the-box-12-lower-1480, dated 2026-12-24 and submitted there by the GitHub account Tessera868, in the registry since its commit 571b3b5 of 2026-12-24). The page of records still showed 1,468 that day. So `coil_12_gt_1468` is withdrawn, because its question has been answered elsewhere, and `coil_12_gt_1480` asks the next one. In the table above the date in that row is the day the registry was read. On 2026-12-24 the registry Leaps in Bounds listed a coil of length 2,956 in dimension 13, 24 longer than the record this goal named (its certificate coil-in-the-box-13-lower-2956, dated 2026-12-24 and submitted there by the GitHub account Tessera868, in the registry since its commit 571b3b5 of 2026-12-24). The page of records still showed 2,932 that day. So `coil_13_gt_2932` is withdrawn, because its question has been answered elsewhere, and `coil_13_gt_2956` asks the next one. In the table above the date in that row is the day the registry was read.
 
 "Length" counts edges. A snake of length L has L + 1 corners, a coil of length L has L. "Since"
 is the date the registry gives for the record's source. "Upper bound" is the best one in the
-registry, and "Room" is the upper bound minus the record: how much longer nobody has ruled out.
+registry's table on the day the row was read: 2026-11-30 for a row whose record has not moved,
+and the day under "Since" for a row whose record has. The registry's table has had lower upper
+bounds for every dimension here since December 2026, so a row read on 2026-11-30 shows more
+room than the registry now leaves. "Room" is the upper bound minus the record: how much longer
+nobody had ruled out on that day.
 A coil always has even length, so a coil longer than 192 has at least 194 edges.
 
 Who holds each record, as the registry cites it:
@@ -81,6 +85,8 @@ Who holds each record, as the registry cites it:
 - `snake_13_gt_2950`: listed by the registry Leaps in Bounds when it was read on 2026-12-01: its certificate snake-in-the-box-13-lower-2950, dated 2026-11-30 and submitted there by the GitHub account seshat1789, in the registry since its commit e181dd3 of 2026-12-01.
 - `snake_12_gt_1496`: listed by the registry Leaps in Bounds when it was read on 2026-12-22: its certificate snake-in-the-box-12-lower-1496, dated 2026-12-22 and submitted there by the GitHub account rastinmajzoob, in the registry since its commit dcc2ab9 of 2026-12-22.
 - `snake_13_gt_2986`: listed by the registry Leaps in Bounds when it was read on 2026-12-22: its certificate snake-in-the-box-13-lower-2986, dated 2026-12-22 and submitted there by the GitHub account rastinmajzoob, in the registry since its commit dcc2ab9 of 2026-12-22.
+- `coil_12_gt_1480`: listed by the registry Leaps in Bounds when it was read on 2026-12-24: its certificate coil-in-the-box-12-lower-1480, dated 2026-12-24 and submitted there by the GitHub account Tessera868, in the registry since its commit 571b3b5 of 2026-12-24.
+- `coil_13_gt_2956`: listed by the registry Leaps in Bounds when it was read on 2026-12-24: its certificate coil-in-the-box-13-lower-2956, dated 2026-12-24 and submitted there by the GitHub account Tessera868, in the registry since its commit 571b3b5 of 2026-12-24.
 
 There are five more problems. `bridge_snake` and `bridge_coil` are the two that every record
 problem may use: they say that a list which passes this goal's check is a snake, or a coil, in the
@@ -195,8 +201,9 @@ gives. Two things to know for the long ones:
   [registry-bounds](https://github.com/colpg/proving-ground-registry-bounds) asks for the upper
   bounds of the smallest of them.
 - For n from 9 to 13 the records are those in the table. The upper bounds are far above them:
-  for snakes the registry cites `2 ^ (n - 1) - 1`, stated in a paper of September 2026, and for
-  coils bounds from 1987, 1998 and October 2026.
+  on 2026-11-30 the registry cited `2 ^ (n - 1) - 1` for snakes, stated in a paper of September
+  2026, and for coils bounds from 1987, 1998 and October 2026. The rows read later carry the
+  lower bounds its table had by then.
 - Nothing here says that a longer snake or coil exists. The records may be the best there is.
 - The keeper's page was read on 2026-11-30 (SHA-256 of the page as fetched: `b88238efa289eb5a1969c9815d7ad1a7bf7d25650e9093c09509e4b46bbe0f49`). Its
   newest note of an update is: "03-nov-2026 with symmetric coils (11-d,len=734, P. Orland, L. Fagan, et al. from their 1-oct-26 dataset) and (12-d,len=1462 and 13-d,len=2890, W. Echols)". The registry was read at commit `452e0cc`.

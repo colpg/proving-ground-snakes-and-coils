@@ -26,7 +26,9 @@ elab "#statements_rest_only_on_permitted_axioms " ids:ident* : command => do
   Snake.coil_10_gt_374.Statement
   Snake.coil_11_gt_740.Statement
   Snake.coil_12_gt_1468.Statement
+  Snake.coil_12_gt_1480.Statement
   Snake.coil_13_gt_2932.Statement
+  Snake.coil_13_gt_2956.Statement
   Snake.coil_9_gt_192.Statement
   Snake.coil_peel_even.Statement
   Snake.small_coil.Statement
