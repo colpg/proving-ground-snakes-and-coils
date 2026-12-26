@@ -1,0 +1,15 @@
+id = "coil_11_gt_744"
+kind = "settle"
+theorem = "Snake.coil_11_gt_744"
+statement = "Snake.coil_11_gt_744.Statement"
+level = "open"
+places = 3
+uses = ["bridge_coil"]
+fidelity = "unreviewed"
+note = "Open: nobody is known to have a coil this long, and nobody is known to have ruled one out. The longest known coil in the 11-dimensional cube has length 744: listed by the registry Leaps in Bounds when it was read on 2026-12-26 (its certificate coil-in-the-box-11-lower-744, dated 2026-12-26 and submitted there by the GitHub account MinfengZhu, in the registry since its commit 19f8b8b of 2026-12-26). Before that the record was 740, and the page of records kept by Tom Ace still showed 740 on that day. The best upper bound in the registry was 978 on that day. Length counts edges. A coil has even length, so one that is longer has at least 746 edges. A proof gives a longer coil: a list of at least 745 vertices that passes `Snake.okCoil 11`. The problem `bridge_coil` turns such a list into the registry's statement, and an answer may import its proof. A refutation proves that 744 is the longest possible. Checking a list of this size in Lean's kernel takes seconds: the README has measured figures. A list of more than about two thousand entries needs `set_option maxRecDepth 100000 in` before its definition. An answer has to pass six checkers. `native_decide` is not accepted. Many people are searching, and these records moved several times in 2026: look at both sources for a newer record before you spend time, and if you find one, an issue on this repository is worth more than an answer."
+
+[source]
+id = "Leaps in Bounds, coil-in-the-box-11: length 744, read 2026-12-26"
+address = "https://leapsinbounds.org/constants/coil-in-the-box-11/"
+open_checked = 2026-12-26
+in_words = "Some coil in the 11-dimensional cube has length at least 745. The longest one known has length 744."
